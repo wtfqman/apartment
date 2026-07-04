@@ -41,6 +41,25 @@ npm start
 npm run dev
 ```
 
+Запуск на сервере через PM2:
+
+```bash
+pm2 start ecosystem.config.cjs
+pm2 save
+```
+
+Перезапуск:
+
+```bash
+pm2 restart apartmentbot
+```
+
+Логи:
+
+```bash
+pm2 logs apartmentbot
+```
+
 Импорт из файла:
 
 ```bash
