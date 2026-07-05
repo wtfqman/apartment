@@ -35,6 +35,8 @@ RAW_IMPORT_PATH=src/data/apartments_raw.txt
 npm start
 ```
 
+Подробная памятка по серверу и PM2 лежит в [DEPLOY.md](DEPLOY.md).
+
 Режим разработки:
 
 ```bash
