@@ -94,32 +94,32 @@ assert.strictEqual(
 );
 
 assert.strictEqual(
-  applyAmountToTemplate('Оплата: {amount}', '3000 ₽'),
-  'Оплата: 3000 ₽',
+  applyAmountToTemplate('Оплата: {amount}', '3000₽'),
+  'Оплата: 3000₽',
   'Подстановка {amount} должна работать'
 );
 
 assert.strictEqual(
-  applyAmountToTemplate('К оплате наличными: ₽.', '3000 ₽'),
-  'К оплате наличными: 3000 ₽.',
+  applyAmountToTemplate('К оплате наличными: ₽.', '3000₽'),
+  'К оплате наличными: 3000₽.',
   'Строка оплаты с ₽ должна заменяться'
 );
 
 assert.strictEqual(
-  applyAmountToTemplate('К оплате наличными:  ₽.', '3000 ₽'),
-  'К оплате наличными: 3000 ₽.',
+  applyAmountToTemplate('К оплате наличными:  ₽.', '3000₽'),
+  'К оплате наличными: 3000₽.',
   'Строка оплаты с лишним пробелом должна заменяться'
 );
 
 assert.strictEqual(
-  applyAmountToTemplate('К оплате наличными: {amount} ₽.', '3000 ₽'),
-  'К оплате наличными: 3000 ₽.',
-  'Не должно появляться 3000 ₽ ₽'
+  applyAmountToTemplate('К оплате наличными: {amount} ₽.', '3000₽'),
+  'К оплате наличными: 3000₽.',
+  'Не должно появляться 3000₽ ₽'
 );
 
 assert.strictEqual(
-  applyAmountToTemplate('Инструкция', '3000 ₽'),
-  'Инструкция\n\nК оплате наличными: 3000 ₽.',
+  applyAmountToTemplate('Инструкция', '3000₽'),
+  'Инструкция\n\nК оплате наличными: 3000₽.',
   'Если места оплаты нет, строка добавляется в конец'
 );
 
@@ -158,20 +158,20 @@ assert.strictEqual(
 
 assert.deepStrictEqual(
   parseAmount('3000 руб'),
-  { value: 3000, text: '3000 ₽' },
-  '3000 руб должно превращаться в 3000 ₽'
+  { value: 3000, text: '3000₽' },
+  '3000 руб должно превращаться в 3000₽'
 );
 
 assert.deepStrictEqual(
   parseAmount('3 000 рублей'),
-  { value: 3000, text: '3000 ₽' },
-  '3 000 рублей должно превращаться в 3000 ₽'
+  { value: 3000, text: '3000₽' },
+  '3 000 рублей должно превращаться в 3000₽'
 );
 
 assert.deepStrictEqual(
   parseAmount('3000₽'),
-  { value: 3000, text: '3000 ₽' },
-  '3000₽ должно превращаться в 3000 ₽'
+  { value: 3000, text: '3000₽' },
+  '3000₽ должно превращаться в 3000₽'
 );
 
 createApartment({

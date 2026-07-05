@@ -15,7 +15,7 @@ function parseAmount(input) {
 
   return {
     value: amount,
-    text: `${amount} ₽`
+    text: `${amount}₽`
   };
 }
 
